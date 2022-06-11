@@ -12,7 +12,7 @@
 
 ## fishjoy 的定位
 
-![image](https://user-images.githubusercontent.com/46661603/173178080-cb9d526e-ae27-4a0e-8fdf-19b9c1fb48e0.png)
+![image](https://user-images.githubusercontent.com/46661603/173179919-f68549dd-c013-41ec-9023-b3ffb143340f.png)
 
 fishjoy 定位为 C++ 服务器框架，因此 fishjoy 需要做下面这些事情
 1. 对操作系统提供的原始 API、机制、数据结构封装成易于调用和理解的基础组件（如将 pthread 封装成简易线程类）
