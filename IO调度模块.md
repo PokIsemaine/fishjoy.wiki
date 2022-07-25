@@ -105,6 +105,8 @@ int main(int argc, char *argv[]) {
  return 0;
 }
 ```
+以下只是大致流程，具体细节可能还和定制器、Hook、重复事件等有关，需要根据代码具体分析
+
 
 1. `fishjoy::IOManager iom;`
 任务队列空，执行 idle 协程，阻塞在 `epoll_wait` 上
